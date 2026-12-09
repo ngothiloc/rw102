@@ -5,14 +5,46 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="51961dbe-b3f4-41a8-92ce-75f8a3f7357e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/backend/common/StringCommon.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/common/StringCommon.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/controller/LectuterController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/controller/MajorController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/controller/StudentController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/repository/IAccountRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/repository/ILectuterRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/repository/IMajorRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/repository/IStudentRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/repository/impl/AccountRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/repository/impl/LectuterRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/repository/impl/MajorRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/repository/impl/StudentRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/service/IAccountService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/service/ILectuterService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/service/IMajorService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/service/IStudentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/service/impl/LectuterServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/service/impl/MajorServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/backend/service/impl/StudentServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/entity/Account.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/entity/Lecturer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/entity/Major.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/entity/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/frontend/LoginFunction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/frontend/MenuFunction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/frontend/Program.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/main/java/org/example/utils/JDBCUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NgoTienLoc_Final_rw102/src/test/java/org/example/AppTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CSV/ErrAccount.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../CSV/account_input.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../OOP/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../OOP/src/Main.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/backend/repository/IDepartmentRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/backend/repository/IDepartmentRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/backend/repository/IPositionRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/backend/repository/IPositionRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/backend/repository/impl/DepartmentRepositoryImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/backend/repository/impl/DepartmentRepositoryImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/backend/repository/impl/PositionRepositoryImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/backend/repository/impl/PositionRepositoryImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/backend/service/impl/AccountServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/backend/service/impl/AccountServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/backend/service/impl/DepartmentServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/backend/service/impl/DepartmentServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/App.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,61 +63,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000118233270938" />
-      <entry key="MS500" value="1.1664949296678633" />
-      <entry key="S2" value="2.0696046596750497" />
-      <entry key="S5" value="2.591510072504553" />
-      <entry key="S10" value="3.021766913567367" />
-      <entry key="S30" value="3.9219456738285774" />
-      <entry key="S60" value="4.39975188439047" />
-      <entry key="M2" value="4.961028734051655" />
-      <entry key="M5" value="8.374869072131306" />
-      <entry key="M10" value="16.34890141829723" />
-      <entry key="M15" value="23.24186796083411" />
-      <entry key="M30" value="37.84235705152921" />
-      <entry key="H1" value="53.48077372843994" />
-      <entry key="H2" value="66.26884616362958" />
-      <entry key="H4" value="74.71983386287589" />
-      <entry key="D1" value="110.19665861226271" />
-      <entry key="W1" value="204.84576568852233" />
+      <entry key="MS100" value="1.0000000053780678" />
+      <entry key="MS500" value="1.0623694049498373" />
+      <entry key="S2" value="2.73699181365793" />
+      <entry key="S5" value="4.631737842775191" />
+      <entry key="S10" value="5.848309535861076" />
+      <entry key="S30" value="7.43610452607019" />
+      <entry key="S60" value="8.134545805131218" />
+      <entry key="M2" value="8.816627040039364" />
+      <entry key="M5" value="12.290891059757488" />
+      <entry key="M10" value="20.276529532858934" />
+      <entry key="M15" value="27.17611453756232" />
+      <entry key="M30" value="41.79094007791338" />
+      <entry key="H1" value="57.44513591722996" />
+      <entry key="H2" value="70.24696733864413" />
+      <entry key="H4" value="78.70755291199669" />
+      <entry key="D1" value="114.19367357650287" />
+      <entry key="W1" value="208.8449817166514" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.484214057899881E-17" />
-      <entry key="MS500" value="5.237547394958627E-4" />
-      <entry key="S2" value="0.25251019318770684" />
-      <entry key="S5" value="1.0778972122593267" />
-      <entry key="S10" value="2.0508684576607914" />
-      <entry key="S30" value="4.155415199747231" />
-      <entry key="S60" value="5.442067285976008" />
-      <entry key="M2" value="7.610264703615371" />
-      <entry key="M5" value="18.695754361562393" />
-      <entry key="M10" value="36.69054078715094" />
-      <entry key="M15" value="50.32091428500436" />
-      <entry key="M30" value="77.61352449848279" />
-      <entry key="H1" value="105.69406636660356" />
-      <entry key="H2" value="128.03677366036098" />
-      <entry key="H4" value="142.55574926966403" />
-      <entry key="D1" value="201.49212991432674" />
-      <entry key="W1" value="350.35341011762176" />
+      <entry key="MS100" value="9.432971962156693E-4" />
+      <entry key="MS500" value="0.24827855308918842" />
+      <entry key="S2" value="0.7864540255524451" />
+      <entry key="S5" value="1.5525034892975094" />
+      <entry key="S10" value="2.564702786268175" />
+      <entry key="S30" value="4.827761070385804" />
+      <entry key="S60" value="6.227202727525179" />
+      <entry key="M2" value="8.460959331428834" />
+      <entry key="M5" value="19.551600541105362" />
+      <entry key="M10" value="37.54993993018394" />
+      <entry key="M15" value="51.19256498317579" />
+      <entry key="M30" value="78.51469068004715" />
+      <entry key="H1" value="106.62681914691841" />
+      <entry key="H2" value="128.99605634551068" />
+      <entry key="H4" value="143.53308569361062" />
+      <entry key="D1" value="202.48679401056472" />
+      <entry key="W1" value="351.3520855192527" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.08021537994209066" />
-      <entry key="MS500" value="0.6896654551500239" />
-      <entry key="S2" value="1.9385146970381502" />
-      <entry key="S5" value="3.3355211780088903" />
-      <entry key="S10" value="4.772276967863429" />
-      <entry key="S30" value="7.861417234339023" />
-      <entry key="S60" value="9.699405915341119" />
-      <entry key="M2" value="12.477104169444251" />
-      <entry key="M5" value="26.98383797134876" />
-      <entry key="M10" value="52.949079960090245" />
-      <entry key="M15" value="73.47769761425913" />
-      <entry key="M30" value="115.38873576910257" />
-      <entry key="H1" value="159.12891595669328" />
-      <entry key="H2" value="194.277806153884" />
-      <entry key="H4" value="217.26010815679527" />
-      <entry key="D1" value="311.68526101033007" />
-      <entry key="W1" value="555.198331335297" />
+      <entry key="MS100" value="0.4322884767853797" />
+      <entry key="MS500" value="1.0126358807814182" />
+      <entry key="S2" value="3.2032487804151923" />
+      <entry key="S5" value="5.866329584424192" />
+      <entry key="S10" value="8.11465722948821" />
+      <entry key="S30" value="12.042433086882653" />
+      <entry key="S60" value="14.213788556366312" />
+      <entry key="M2" value="17.179687150945604" />
+      <entry key="M5" value="31.754157317036668" />
+      <entry key="M10" value="57.73534489363063" />
+      <entry key="M15" value="78.28307296342668" />
+      <entry key="M30" value="120.23820109087465" />
+      <entry key="H1" value="164.0258754734673" />
+      <entry key="H2" value="199.21512652965052" />
+      <entry key="H4" value="222.22511992687157" />
+      <entry key="D1" value="316.67693247057304" />
+      <entry key="W1" value="560.1962216691614" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -99,6 +131,7 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;Application.App.executor&quot;: &quot;Run&quot;,
     &quot;Application.Program.executor&quot;: &quot;Run&quot;,
     &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
@@ -125,7 +158,20 @@
       <recent name="$PROJECT_DIR$/src/main/java/org/example" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Application.App">
+    <configuration name="App" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.App" />
+      <module name="buoi14" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Program" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.frontend.Program" />
       <module name="buoi14" />
@@ -141,6 +187,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.App" />
         <item itemvalue="Application.Program" />
       </list>
     </recent_temporary>

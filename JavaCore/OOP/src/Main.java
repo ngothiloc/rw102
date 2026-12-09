@@ -4,6 +4,7 @@
 //chuyến các đối tượng thực tế thành các class trong code đế dê quản lý
 //1 đối tượng 2 thành phần : thuộc tính, phương thức
 //các đặc điểm của đối tượng tên, địa chỉ, tài khoản, email các hành động của đôi tượng an, uong
+
 //4 tính chất
     //- đóng gói: các class khác nhau ko thế truy cập trực tiếp tới các thuộc tính của
         //class khác mà chỉ có thể truy cập gián tiếp thông qua getter, setter.
@@ -23,33 +24,32 @@
                 //con Chó: gâu gâu
                 //con mèo: meow meow
                 //con gà: Ò Ó O
-    //tính đa hình dc thể hiện qua overload và override
-        //OVERLOAD (ghi chồng lên nhau): trong 1 class các phương thức cùng tên
-        //        , khác tham số thì do coi là overloading
-        // contructor dung overload nhieu nhat
+        //tính đa hình dc thể hiện qua overload và override
+            //OVERLOAD (ghi chồng lên nhau): trong 1 class các phương thức cùng tên
+            //        , khác tham số thì do coi là overloading
+            // contructor dung overload nhieu nhat
 
-        //OVERRIDE (ghi đè): trong quan hệ kế thừa, Class con sửa lại
-             // phương thức (giữ nguyên tên và tham số) của class cha thì de coi là ghi đè
-            // subclass
+            //OVERRIDE (ghi đè): trong quan hệ kế thừa, Class con sửa lại
+                 // phương thức (giữ nguyên tên và tham số) của class cha thì de coi là ghi đè
+                // subclass
 
     //- trừu tượng: che dấu đi quá tình xử lý bên trong của 1 hành động.
         //VD: Lớp đang học qua zoom, khi mình nói thì mọi người nghe được, khi mọi người nói thì mình nghe được
         // nhưng mình ko thể biết được zoom hoạt động như nào để truyền được âm thanh
         // điều khiển: ấn tăng âm lượng thì TV sẽ nói to hơn và ngược lại (ko bt được cách TV và điều khiển hoạt động như nào)
 
-    //Phương thức trừu tượng (abstract method) là phương thức chỉ khai báo, không có phần thân, để lớp con tự triển khai.
+        //Phương thức trừu tượng (abstract method) là phương thức chỉ khai báo, không có phần thân, để lớp con tự triển khai.
 
-    // tình trừu tượng được thể hiện qua "abstract class" và "interface"
-        // abstract class: về cơ bản vẫn là 1 class (có phương thức và thuộc tính)
-//            -- sẽ có thêm phương thức trừu tượng (phương thức abstract)
-//                + là phương thức "ko có" phần thân
-//                + Phần thân sẽ được triển khai ở class con kế thừa
-//                + Class và abstract class ko hỡ trợ đa kế thừa
-//             - Class nào kế thừa thì mặc định phải ghi đè phương thức trừu tượng đó
-       //  interface: ko phải là class (ko có phương thức và thuộc tính)
-//                 - chỉ có phương thức trừu tượng
-//                 - Class nào kế thừa (triển khai) thì mặc định phải ghi đè phương thức trừu tượng đó
-//                 - Hỗ trợ đa kế thừa
+            // tình trừu tượng được thể hiện qua "abstract class" và "interface"
+                // abstract class: về cơ bản vẫn là 1 class (có phương thức và thuộc tính)
+        //            -- sẽ có thêm phương thức trừu tượng (phương thức abstract)
+        //                   hỗ trợ phuong thuc truu tuong
+        //                + Phần thân sẽ được triển khai ở class con kế thừa
+        //                + Class và abstract class ko hỡ trợ đa kế thừa
+        //             - Class nào kế thừa thì mặc định phải ghi đè phương thức trừu tượng đó
+               //  interface: ko phải là class (ko có phương thức và thuộc tính)
+        //                 - Class nào kế thừa (triển khai) thì mặc định phải ghi đè phương thức trừu tượng đó
+        //                 - Hỗ trợ đa kế thừa
 
 //instanceof: trong Java thì nó dùng để kiểm tra một object có thuộc một kiểu/class/interface nào đó hay không.
 
@@ -67,8 +67,12 @@
 // nguyen thuy luu ở bộ nhớ stack
 //object lưu ở bộ nhớ heap
 
-//nguyên thuỷ: int, double, char, boolean -- so sánh giá trị ==
-//Object: String, Integer, Student -- so sánh giá trị .equals()
+//nguyên thuỷ: int, double, char, boolean -- so sánh giá trị == (so sánh đại chỉ ô nhớ) (true false int) (ko có phương thức hỗ trợ)
+//Object: String, Integer, Student -- so sánh giá trị .equals()inter (auto null)
+//cách đặt tên: chữ hoa
+//dùng nguyên thuỷ khu ko su dung cac ham lien quan, ko chua gia tri null
+
+//các oẹct khác thì sẽ lưu ở các bọ nhớ khác nhau nên phải so sánh equals
 
 // Statement: dùng để thực thi câu SQL cố định, không có tham số.
 
@@ -149,6 +153,10 @@
 
 //final dùng với static để khai báo hằng số
 
+//Generic trong Java là cách viết code cho phép một class/method làm việc với nhiều kiểu dữ liệu,
+//Khi bạn muốn cùng một logic hoạt động với nhiều kiểu dữ liệu mà không phải viết lại code và không cần ép kiểu.
+//Gặp nhiều nhất trong Java Core: List<T>, Set<T>, Map<K,V>, Optional<T> và các method generic.
+
 
 
 public class Main {
@@ -157,10 +165,7 @@ public class Main {
         // to see how IntelliJ IDEA suggests fixing it.
         System.out.printf("Hello and welcome!");
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        int a = 5;
+        System.out.println(a/0);
     }
 }
