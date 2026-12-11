@@ -1,4 +1,5 @@
 var idUpdate = -1; // id cần update
+var URL = "http://localhost:8080";
 
 // hiển thị danh sách department
 loadTable();
@@ -11,7 +12,7 @@ function loadTable() {
   // call API để lấy danh sách department
   $.ajax({
     type: "GET", // TODO: method (GET)
-    url: "http://localhost:8080/api/v1/departments", // TODO: url API danh sách department
+    url: `${URL}/api/v1/departments`, // TODO: url API danh sách department
     dataType: "json",
     success: function (response) {
       //response: dữ liệu trả ra(kết quả)
@@ -67,7 +68,7 @@ function deleteDepartment(id) {
     // call API để xóa dữ liệu
     $.ajax({
       type: "DELETE", // TODO: method (DELETE)
-      url: `http://localhost:8080/api/v1/departments/${id}`, // TODO: url API xóa department (kèm id)
+      url: `${URL}/api/v1/departments/${id}`, // TODO: url API xóa department (kèm id)
       dataType: "json", // TODO: dataType (JSON)
       success: function (response) {
         loadTable(); // load lại danh sách department
@@ -89,7 +90,7 @@ function create() {
   // - call api tạo department   JSON
   $.ajax({
     type: "POST", // TODO: method (POST)
-    url: "http://localhost:8080/api/v1/departments", // TODO: url API tạo department
+    url: `${URL}/api/v1/departments`, // TODO: url API tạo department
     data: JSON.stringify(newDepartment), // chuyển object to json
     contentType: "application/json", // TODO: contentType (application/json)
     success: function (response) {
@@ -113,7 +114,7 @@ function editDepartment(id) {
   // call api để tìm ra department tương ứng
   $.ajax({
     type: "GET", // TODO: method (GET)
-    url: `http://localhost:8080/api/v1/departments/${id}`, // TODO: url API lấy 1 department (kèm id)
+    url: `${URL}/api/v1/departments/${id}`, // TODO: url API lấy 1 department (kèm id)
     dataType: "json", // TODO: dataType (JSON)
     success: function (response) {
       // tồn tại
@@ -139,7 +140,7 @@ function update() {
   // call API update department
   $.ajax({
     type: "PUT", // TODO: method (PUT)
-    url: `http://localhost:8080/api/v1/departments/${idUpdate}`, // TODO: url API update department (kèm id)
+    url: `${URL}/api/v1/departments/${idUpdate}`, // TODO: url API update department (kèm id)
     data: JSON.stringify(updateDepartment),
     contentType: "application/json", // TODO: contentType (application/json)
     success: function (response) {
